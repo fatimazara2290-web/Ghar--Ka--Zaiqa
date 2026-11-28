@@ -1,1 +1,1 @@
-# Ghar--Ka--Zaiqa
+# Ghar-Ka-Zaiqa
